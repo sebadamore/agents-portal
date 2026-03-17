@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agents Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-mark">AP</div>
+      <span class="logo-label">Agents Portal</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" data-view="dashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="nav-item" data-view="agents">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        <span>Agents</span>
+      </a>
+      <a href="#" class="nav-item" data-view="chat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span>Chat</span>
+        <span class="nav-badge">3</span>
+      </a>
+      <a href="#" class="nav-item" data-view="tasks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span>Tasks</span>
+      </a>
+      <a href="#" class="nav-item nav-item--highlight" data-view="new-project">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+        <span>New Project</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a href="#" class="nav-item" data-view="settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>Settings</span>
+      </a>
+      <div class="user-chip">
+        <div class="user-avatar">S</div>
+        <div class="user-info">
+          <span class="user-name">Sebastian</span>
+          <span class="user-role">Design Lead</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- DASHBOARD VIEW -->
+    <section class="view active" id="view-dashboard">
+      <div class="view-header">
+        <div>
+          <h1 class="view-title">Dashboard</h1>
+          <p class="view-subtitle">Your agents are ready. Here's what's happening.</p>
+        </div>
+        <div class="header-actions">
+          <span class="date-chip">Mar 17, 2026</span>
+        </div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-icon stat-icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">6</div>
+            <div class="stat-label">Active Agents</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon stat-icon--green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">14</div>
+            <div class="stat-label">Tasks in Progress</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon stat-icon--purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">3</div>
+            <div class="stat-label">Unread Messages</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon stat-icon--orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">2</div>
+            <div class="stat-label">Docs Ready</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRD CTA Banner -->
+      <div class="prd-cta-banner" id="prd-cta-banner">
+        <div class="prd-cta-left">
+          <div class="prd-cta-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="26" height="26"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <div>
+            <div class="prd-cta-title">Create a Product Requirements Document</div>
+            <div class="prd-cta-desc">Answer structured questions — user insights, goals, features, timeline — and get a shareable PDF ready for leadership in minutes.</div>
+          </div>
+        </div>
+        <button class="btn-primary prd-cta-btn" id="start-prd-btn">Create PRD →</button>
+      </div>
+
+      <div class="dashboard-grid">
+        <!-- Active Agents -->
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">Active Agents</h2>
+            <button class="btn-link" data-view-link="agents">View all</button>
+          </div>
+          <div class="agent-list-mini">
+            <div class="agent-mini" data-agent-id="0">
+              <div class="agent-avatar" style="--c:#6C63FF">R</div>
+              <div class="agent-mini-info">
+                <span class="agent-mini-name">Research Agent</span>
+                <span class="agent-mini-status status--active">Running task</span>
+              </div>
+              <button class="btn-icon" title="Chat" data-chat-agent="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </button>
+            </div>
+            <div class="agent-mini" data-agent-id="1">
+              <div class="agent-avatar" style="--c:#F472B6">D</div>
+              <div class="agent-mini-info">
+                <span class="agent-mini-name">Design Agent</span>
+                <span class="agent-mini-status status--active">Processing</span>
+              </div>
+              <button class="btn-icon" title="Chat" data-chat-agent="1">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </button>
+            </div>
+            <div class="agent-mini" data-agent-id="2">
+              <div class="agent-avatar" style="--c:#34D399">C</div>
+              <div class="agent-mini-info">
+                <span class="agent-mini-name">Code Agent</span>
+                <span class="agent-mini-status status--idle">Idle</span>
+              </div>
+              <button class="btn-icon" title="Chat" data-chat-agent="2">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </button>
+            </div>
+            <div class="agent-mini" data-agent-id="3">
+              <div class="agent-avatar" style="--c:#FBBF24">W</div>
+              <div class="agent-mini-info">
+                <span class="agent-mini-name">Writing Agent</span>
+                <span class="agent-mini-status status--active">Running task</span>
+              </div>
+              <button class="btn-icon" title="Chat" data-chat-agent="3">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Tasks -->
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">Recent Tasks</h2>
+            <button class="btn-link" data-view-link="tasks">View all</button>
+          </div>
+          <div class="task-list-mini">
+            <div class="task-mini">
+              <div class="task-dot task-dot--running"></div>
+              <div class="task-mini-info">
+                <span class="task-mini-name">Research competitive landscape for Mural v3</span>
+                <span class="task-mini-meta">Research Agent · 42% done</span>
+              </div>
+              <div class="task-mini-bar">
+                <div class="task-mini-fill" style="width:42%"></div>
+              </div>
+            </div>
+            <div class="task-mini">
+              <div class="task-dot task-dot--running"></div>
+              <div class="task-mini-info">
+                <span class="task-mini-name">Draft Product Design Steering document</span>
+                <span class="task-mini-meta">Writing Agent · 68% done</span>
+              </div>
+              <div class="task-mini-bar">
+                <div class="task-mini-fill" style="width:68%"></div>
+              </div>
+            </div>
+            <div class="task-mini">
+              <div class="task-dot task-dot--done"></div>
+              <div class="task-mini-info">
+                <span class="task-mini-name">Summarize feedback from design review</span>
+                <span class="task-mini-meta">Design Agent · Completed</span>
+              </div>
+              <div class="task-mini-bar">
+                <div class="task-mini-fill" style="width:100%; background:#34D399"></div>
+              </div>
+            </div>
+            <div class="task-mini">
+              <div class="task-dot task-dot--queued"></div>
+              <div class="task-mini-info">
+                <span class="task-mini-name">Generate component audit report</span>
+                <span class="task-mini-meta">Code Agent · Queued</span>
+              </div>
+              <div class="task-mini-bar">
+                <div class="task-mini-fill" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Chat -->
+        <div class="card card--tall">
+          <div class="card-header">
+            <h2 class="card-title">Quick Chat</h2>
+            <div class="agent-selector-mini">
+              <select id="quick-chat-agent-select">
+                <option value="0">Research Agent</option>
+                <option value="1">Design Agent</option>
+                <option value="2">Code Agent</option>
+                <option value="3">Writing Agent</option>
+              </select>
+            </div>
+          </div>
+          <div class="quick-chat-messages" id="quick-chat-messages">
+            <div class="chat-msg chat-msg--agent">
+              <div class="chat-msg-avatar" style="--c:#6C63FF">R</div>
+              <div class="chat-msg-bubble">Hey! Ready to help. What do you need?</div>
+            </div>
+          </div>
+          <div class="quick-chat-input">
+            <input type="text" id="quick-chat-input" placeholder="Message an agent…" />
+            <button class="btn-send" id="quick-chat-send">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AGENTS VIEW -->
+    <section class="view" id="view-agents">
+      <div class="view-header">
+        <div>
+          <h1 class="view-title">Agents</h1>
+          <p class="view-subtitle">Manage, configure and customize your agents.</p>
+        </div>
+        <button class="btn-primary" id="add-agent-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          New Agent
+        </button>
+      </div>
+
+      <div class="agents-grid" id="agents-grid">
+        <!-- populated by JS -->
+      </div>
+
+      <!-- Agent Edit Drawer -->
+      <div class="drawer-overlay" id="agent-drawer-overlay"></div>
+      <aside class="drawer" id="agent-drawer">
+        <div class="drawer-header">
+          <h2 class="drawer-title" id="drawer-title">Edit Agent</h2>
+          <button class="btn-icon" id="close-drawer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <div class="drawer-body">
+          <div class="drawer-agent-hero">
+            <div class="agent-avatar-lg" id="drawer-avatar">R</div>
+            <div>
+              <input class="drawer-input" id="drawer-name" placeholder="Agent name" />
+              <input class="drawer-input drawer-input--sm" id="drawer-desc" placeholder="Short description" />
+            </div>
+          </div>
+
+          <div class="drawer-section">
+            <div class="section-label">Skills</div>
+            <div class="skill-tags" id="drawer-skills"></div>
+            <div class="add-skill-row">
+              <input type="text" class="drawer-input drawer-input--sm" id="new-skill-input" placeholder="Add a skill…" />
+              <button class="btn-secondary btn-sm" id="add-skill-btn">Add</button>
+            </div>
+          </div>
+
+          <div class="drawer-section">
+            <div class="section-label">Resources</div>
+            <div class="resource-list" id="drawer-resources"></div>
+            <label class="upload-zone-sm" id="resource-upload-zone">
+              <input type="file" multiple hidden id="resource-file-input" />
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              Upload resource
+            </label>
+          </div>
+
+          <div class="drawer-section">
+            <div class="section-label">System prompt</div>
+            <textarea class="drawer-textarea" id="drawer-prompt" placeholder="Describe how this agent should behave…" rows="5"></textarea>
+          </div>
+
+          <div class="drawer-actions">
+            <button class="btn-danger-outline" id="delete-agent-btn">Delete agent</button>
+            <button class="btn-primary" id="save-agent-btn">Save changes</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- CHAT VIEW -->
+    <section class="view" id="view-chat">
+      <div class="chat-layout">
+        <!-- Conversation list -->
+        <div class="chat-sidebar">
+          <div class="chat-sidebar-header">
+            <h2 class="card-title">Messages</h2>
+            <button class="btn-icon" id="new-convo-btn" title="New conversation">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+          </div>
+          <div class="convo-list" id="convo-list">
+            <!-- populated by JS -->
+          </div>
+        </div>
+
+        <!-- Chat area -->
+        <div class="chat-main">
+          <div class="chat-header" id="chat-header">
+            <div class="agent-avatar" id="chat-header-avatar" style="--c:#6C63FF">R</div>
+            <div>
+              <div class="chat-header-name" id="chat-header-name">Research Agent</div>
+              <div class="chat-header-status">
+                <span class="status-dot status-dot--online"></span> Online
+              </div>
+            </div>
+            <div class="chat-header-actions">
+              <button class="btn-secondary btn-sm" id="assign-task-from-chat">Assign Task</button>
+            </div>
+          </div>
+          <div class="chat-messages" id="chat-messages">
+            <!-- populated by JS -->
+          </div>
+          <div class="chat-input-area">
+            <label class="attach-btn" title="Attach file">
+              <input type="file" hidden id="chat-attach-input" />
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+            </label>
+            <input type="text" class="chat-input" id="chat-input" placeholder="Message…" />
+            <button class="btn-send" id="chat-send">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASKS VIEW -->
+    <section class="view" id="view-tasks">
+      <div class="view-header">
+        <div>
+          <h1 class="view-title">Tasks</h1>
+          <p class="view-subtitle">Track everything your agents are working on.</p>
+        </div>
+        <button class="btn-primary" id="new-task-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          New Task
+        </button>
+      </div>
+
+      <div class="task-filter-row">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="running">Running</button>
+        <button class="filter-chip" data-filter="queued">Queued</button>
+        <button class="filter-chip" data-filter="done">Completed</button>
+      </div>
+
+      <div class="tasks-board" id="tasks-board">
+        <!-- populated by JS -->
+      </div>
+
+      <!-- New Task Modal -->
+      <div class="modal-overlay hidden" id="task-modal-overlay">
+        <div class="modal">
+          <div class="modal-header">
+            <h2 class="modal-title">New Task</h2>
+            <button class="btn-icon" id="close-task-modal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+          <div class="modal-body">
+            <label class="field-label">Task name</label>
+            <input type="text" class="drawer-input" id="task-name-input" placeholder="Describe the task…" />
+            <label class="field-label">Assign to</label>
+            <select class="drawer-input" id="task-agent-select">
+              <option value="0">Research Agent</option>
+              <option value="1">Design Agent</option>
+              <option value="2">Code Agent</option>
+              <option value="3">Writing Agent</option>
+              <option value="4">Data Agent</option>
+              <option value="5">Strategy Agent</option>
+            </select>
+            <label class="field-label">Priority</label>
+            <select class="drawer-input" id="task-priority-select">
+              <option value="high">High</option>
+              <option value="medium" selected>Medium</option>
+              <option value="low">Low</option>
+            </select>
+            <label class="field-label">Notes</label>
+            <textarea class="drawer-textarea" id="task-notes-input" rows="3" placeholder="Any additional context…"></textarea>
+          </div>
+          <div class="modal-footer">
+            <button class="btn-secondary" id="cancel-task-modal">Cancel</button>
+            <button class="btn-primary" id="create-task-btn">Create Task</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW PROJECT VIEW -->
+    <section class="view" id="view-new-project">
+      <div class="view-header">
+        <div>
+          <h1 class="view-title">New Project</h1>
+          <p class="view-subtitle">Let agents help you create structured documents and deliverables.</p>
+        </div>
+      </div>
+
+      <!-- Step indicator -->
+      <div class="steps-row">
+        <div class="step active" data-step="1">
+          <div class="step-num">1</div>
+          <span>Choose Type</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step" data-step="2">
+          <div class="step-num">2</div>
+          <span>Details</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step" data-step="3">
+          <div class="step-num">3</div>
+          <span>Resources</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step" data-step="4">
+          <div class="step-num">4</div>
+          <span>Configure</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step" data-step="5">
+          <div class="step-num">5</div>
+          <span>Export</span>
+        </div>
+      </div>
+
+      <!-- Step panels -->
+      <div class="step-panel active" id="step-panel-1">
+        <h2 class="step-heading">What would you like to create?</h2>
+        <div class="doc-types-grid">
+          <div class="doc-type-card active" data-doc-type="pds">
+            <div class="doc-type-icon">📐</div>
+            <div class="doc-type-name">Product Design Steering</div>
+            <div class="doc-type-desc">Define design direction, principles and decisions for a product area.</div>
+          </div>
+          <div class="doc-type-card" data-doc-type="prd">
+            <div class="doc-type-icon">📋</div>
+            <div class="doc-type-name">Product Requirements Doc</div>
+            <div class="doc-type-desc">Capture goals, user needs and feature specs for a product initiative.</div>
+          </div>
+          <div class="doc-type-card" data-doc-type="brief">
+            <div class="doc-type-icon">✏️</div>
+            <div class="doc-type-name">Design Brief</div>
+            <div class="doc-type-desc">Frame a design challenge with context, constraints and success metrics.</div>
+          </div>
+          <div class="doc-type-card" data-doc-type="review">
+            <div class="doc-type-icon">🔍</div>
+            <div class="doc-type-name">Design Review</div>
+            <div class="doc-type-desc">Structure feedback, patterns and recommendations from a review session.</div>
+          </div>
+          <div class="doc-type-card" data-doc-type="research">
+            <div class="doc-type-icon">🔬</div>
+            <div class="doc-type-name">Research Report</div>
+            <div class="doc-type-desc">Synthesize user research findings into actionable insights.</div>
+          </div>
+          <div class="doc-type-card" data-doc-type="custom">
+            <div class="doc-type-icon">⚡</div>
+            <div class="doc-type-name">Custom Document</div>
+            <div class="doc-type-desc">Describe the output you want and agents will structure it for you.</div>
+          </div>
+        </div>
+        <div class="step-nav">
+          <span></span>
+          <button class="btn-primary" id="step1-next">Continue →</button>
+        </div>
+      </div>
+
+      <div class="step-panel" id="step-panel-2">
+        <h2 class="step-heading">Tell us about this project</h2>
+        <div class="form-group">
+          <label class="field-label">Project title</label>
+          <input type="text" class="drawer-input" id="proj-title" placeholder="e.g. Collaboration Features – Design Steering Q2 2026" />
+        </div>
+        <div class="form-group">
+          <label class="field-label">Context / background</label>
+          <textarea class="drawer-textarea" id="proj-context" rows="4" placeholder="What's this project about? What problem are we solving?"></textarea>
+        </div>
+        <div class="form-group">
+          <label class="field-label">Target audience</label>
+          <input type="text" class="drawer-input" id="proj-audience" placeholder="e.g. Design team, Engineering, Leadership…" />
+        </div>
+        <div class="form-group">
+          <label class="field-label">Key goals or questions to answer</label>
+          <textarea class="drawer-textarea" id="proj-goals" rows="3" placeholder="What should the document achieve or answer?"></textarea>
+        </div>
+        <div class="step-nav">
+          <button class="btn-secondary" data-step-back="1">← Back</button>
+          <button class="btn-primary" id="step2-next">Continue →</button>
+        </div>
+      </div>
+
+      <div class="step-panel" id="step-panel-3">
+        <h2 class="step-heading">Upload resources and references</h2>
+        <p class="step-desc">Add any files, research, notes or links that the agents should draw from when generating the document.</p>
+
+        <label class="upload-zone" id="proj-upload-zone">
+          <input type="file" multiple hidden id="proj-file-input" />
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          <div class="upload-zone-text">
+            <span class="upload-title">Drop files here or click to browse</span>
+            <span class="upload-sub">PDF, DOCX, images, Markdown, text — anything relevant</span>
+          </div>
+        </label>
+
+        <div class="uploaded-files" id="uploaded-files-list"></div>
+
+        <div class="form-group" style="margin-top:24px">
+          <label class="field-label">Or paste links / URLs</label>
+          <div class="link-input-row">
+            <input type="text" class="drawer-input" id="proj-link-input" placeholder="https://…" />
+            <button class="btn-secondary btn-sm" id="proj-add-link">Add link</button>
+          </div>
+          <div class="link-list" id="link-list"></div>
+        </div>
+
+        <div class="step-nav">
+          <button class="btn-secondary" data-step-back="2">← Back</button>
+          <button class="btn-primary" id="step3-next">Continue →</button>
+        </div>
+      </div>
+
+      <div class="step-panel" id="step-panel-4">
+        <h2 class="step-heading">Configure output</h2>
+
+        <div class="form-group">
+          <label class="field-label">Assign agents to this project</label>
+          <div class="agent-assign-list" id="agent-assign-list">
+            <!-- populated by JS -->
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label">Tone &amp; style</label>
+          <div class="tone-chips">
+            <button class="tone-chip active" data-tone="professional">Professional</button>
+            <button class="tone-chip" data-tone="concise">Concise</button>
+            <button class="tone-chip" data-tone="narrative">Narrative</button>
+            <button class="tone-chip" data-tone="technical">Technical</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label">Export format</label>
+          <div class="format-chips">
+            <button class="format-chip active" data-format="md">Markdown</button>
+            <button class="format-chip" data-format="pdf">PDF</button>
+            <button class="format-chip" data-format="notion">Notion</button>
+            <button class="format-chip" data-format="gdoc">Google Doc</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label">Additional instructions</label>
+          <textarea class="drawer-textarea" id="proj-instructions" rows="3" placeholder="Any specific sections, things to include or avoid…"></textarea>
+        </div>
+
+        <div class="step-nav">
+          <button class="btn-secondary" data-step-back="3">← Back</button>
+          <button class="btn-primary" id="step4-next">Generate Document →</button>
+        </div>
+      </div>
+
+      <div class="step-panel" id="step-panel-5">
+        <div class="export-view">
+          <div class="generating-state hidden" id="generating-state">
+            <div class="spinner"></div>
+            <div class="generating-label">Agents are collaborating on your document…</div>
+            <div class="generating-sub">Research → Drafting → Review → Formatting</div>
+          </div>
+
+          <div class="export-ready hidden" id="export-ready">
+            <div class="export-icon">✅</div>
+            <h2 class="export-title" id="export-title">Product Design Steering ready</h2>
+            <p class="export-desc">Your document has been generated. Review it below or export directly.</p>
+
+            <div class="doc-preview-card" id="doc-preview-card">
+              <!-- populated by JS -->
+            </div>
+
+            <div class="export-actions">
+              <button class="btn-secondary" id="edit-before-export">Edit before export</button>
+              <button class="btn-primary" id="export-doc-btn">Export Document</button>
+            </div>
+
+            <div class="export-format-note" id="export-format-note">Exporting as Markdown</div>
+
+            <button class="btn-link" id="start-new-project" style="margin-top:32px">← Start a new project</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRD WIZARD VIEW -->
+    <section class="view" id="view-prd">
+      <div class="view-header">
+        <div>
+          <button class="btn-link" data-view-link="dashboard" style="margin-bottom:6px;font-size:13px">← Back to Dashboard</button>
+          <h1 class="view-title">Create PRD</h1>
+          <p class="view-subtitle">Answer structured questions and generate a shareable PDF for leadership.</p>
+        </div>
+      </div>
+
+      <!-- Progress pills -->
+      <div class="prd-progress">
+        <div class="prd-step-pill active" data-prd-step="1">1. Overview</div>
+        <div class="prd-step-pill" data-prd-step="2">2. Users</div>
+        <div class="prd-step-pill" data-prd-step="3">3. Goals</div>
+        <div class="prd-step-pill" data-prd-step="4">4. Features</div>
+        <div class="prd-step-pill" data-prd-step="5">5. Generate</div>
+      </div>
+
+      <!-- Step 1: The Initiative -->
+      <div class="prd-panel active" id="prd-panel-1">
+        <div class="prd-panel-inner">
+          <div class="prd-step-label">Step 1 of 5 — The Initiative</div>
+          <h2 class="step-heading">What are you building?</h2>
+          <div class="form-group">
+            <label class="field-label">Initiative or product area name <span class="required-mark">*</span></label>
+            <input type="text" class="drawer-input" id="prd-initiative-name" placeholder="e.g. Real-time Collaboration v2, Mobile Onboarding Redesign" />
+          </div>
+          <div class="form-group">
+            <label class="field-label">Problem statement — what problem are we solving, and for whom?</label>
+            <textarea class="drawer-textarea" id="prd-problem" rows="4" placeholder="e.g. Distributed teams struggle to co-edit canvases in real-time without conflicts. This leads to frustration and lost work for enterprise users who collaborate across time zones."></textarea>
+          </div>
+          <div class="form-group">
+            <label class="field-label">Opportunity — why now? What's the market signal or business driver?</label>
+            <textarea class="drawer-textarea" id="prd-opportunity" rows="3" placeholder="e.g. Q1 NPS data shows real-time collaboration as the #1 request. Competitors launched similar features last quarter. 40% of churn cites this gap."></textarea>
+          </div>
+        </div>
+        <div class="prd-step-nav">
+          <span></span>
+          <button class="btn-primary" id="prd-1-next">Users &amp; Insights →</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Users & Insights -->
+      <div class="prd-panel" id="prd-panel-2">
+        <div class="prd-panel-inner">
+          <div class="prd-step-label">Step 2 of 5 — Users &amp; Insights</div>
+          <h2 class="step-heading">Who are we building for?</h2>
+          <div class="form-group">
+            <label class="field-label">Target users and personas</label>
+            <input type="text" class="drawer-input" id="prd-personas" placeholder="e.g. Enterprise design leads, remote product teams, UX researchers in SMBs" />
+          </div>
+          <div class="form-group">
+            <label class="field-label">Key pain points — what frustrates them today?</label>
+            <textarea class="drawer-textarea" id="prd-pain-points" rows="4" placeholder="e.g. Cursor conflicts when two users edit the same element. Version history is hard to track. Notifications interrupt focused work."></textarea>
+          </div>
+          <div class="form-group">
+            <label class="field-label">User research &amp; data — paste quotes, metrics, survey results, usability findings</label>
+            <textarea class="drawer-textarea" id="prd-research" rows="5" placeholder="e.g. From March 2026 user interviews: 8/10 participants cited sync issues as deal-breakers. Collaboration CSAT = 3.2/5. Top verbatim: 'I wish I could see where my teammate is in real time.'"></textarea>
+          </div>
+          <div class="form-group">
+            <label class="field-label">Jobs to be done <span class="field-optional">optional</span></label>
+            <textarea class="drawer-textarea" id="prd-jtbd" rows="3" placeholder="e.g. When I'm in a design session with my team, I want to see their cursors and edits live, so I can coordinate without switching to Slack."></textarea>
+          </div>
+        </div>
+        <div class="prd-step-nav">
+          <button class="btn-secondary" data-prd-back="1">← Overview</button>
+          <button class="btn-primary" id="prd-2-next">Goals &amp; Metrics →</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Goals & Success -->
+      <div class="prd-panel" id="prd-panel-3">
+        <div class="prd-panel-inner">
+          <div class="prd-step-label">Step 3 of 5 — Goals &amp; Success</div>
+          <h2 class="step-heading">How will we know we succeeded?</h2>
+          <div class="form-group">
+            <label class="field-label">Business goals for this initiative</label>
+            <textarea class="drawer-textarea" id="prd-biz-goals" rows="3" placeholder="e.g. Increase enterprise retention by 10%. Reduce churn attributed to collaboration gaps. Win back 3 churned enterprise accounts."></textarea>
+          </div>
+          <div class="form-group">
+            <label class="field-label">Success metrics / KPIs — what do we measure?</label>
+            <textarea class="drawer-textarea" id="prd-kpis" rows="4" placeholder="e.g. Real-time session adoption ≥ 60% of DAU within 90 days. Collaboration CSAT → 4.2/5. Support tickets for sync issues ↓ 40%."></textarea>
+          </div>
+          <div class="form-group">
+            <label class="field-label">Non-goals — what are we explicitly NOT solving?</label>
+            <textarea class="drawer-textarea" id="prd-non-goals" rows="3" placeholder="e.g. We are not building voice/video integration. Offline mode is out of scope for v1."></textarea>
+          </div>
+        </div>
+        <div class="prd-step-nav">
+          <button class="btn-secondary" data-prd-back="2">← Users</button>
+          <button class="btn-primary" id="prd-3-next">Features &amp; Scope →</button>
+        </div>
+      </div>
+
+      <!-- Step 4: Features & Scope -->
+      <div class="prd-panel" id="prd-panel-4">
+        <div class="prd-panel-inner">
+          <div class="prd-step-label">Step 4 of 5 — Features &amp; Scope</div>
+          <h2 class="step-heading">What are we shipping?</h2>
+          <div class="form-group">
+            <label class="field-label">Key capabilities and features</label>
+            <textarea class="drawer-textarea" id="prd-features" rows="6" placeholder="- Live cursor presence (name + color)&#10;- Real-time element co-editing with conflict resolution&#10;- Collaborative undo/redo history&#10;- Typing indicators in comments&#10;- @mention notifications in canvas"></textarea>
+          </div>
+          <div class="form-group">
+            <label class="field-label">Must-have vs. nice-to-have breakdown</label>
+            <textarea class="drawer-textarea" id="prd-priority" rows="3" placeholder="e.g. Must-have: live cursors, real-time edits, conflict resolution. Nice-to-have: cursor trails, presence history, auto-follow mode."></textarea>
+          </div>
+          <div class="form-group">
+            <label class="field-label">Constraints — technical, legal, resource, or platform limits</label>
+            <textarea class="drawer-textarea" id="prd-constraints" rows="3" placeholder="e.g. Must work within current WebSocket infrastructure. GDPR compliance for EU users. Team: 2 engineers, 1 designer, 1 PM."></textarea>
+          </div>
+          <div class="form-group">
+            <label class="field-label">Dependencies &amp; integrations <span class="field-optional">optional</span></label>
+            <input type="text" class="drawer-input" id="prd-dependencies" placeholder="e.g. Presence Service v2, Canvas Sync API, Notification infrastructure" />
+          </div>
+        </div>
+        <div class="prd-step-nav">
+          <button class="btn-secondary" data-prd-back="3">← Goals</button>
+          <button class="btn-primary" id="prd-4-next">Stakeholders →</button>
+        </div>
+      </div>
+
+      <!-- Step 5: Stakeholders + Generate -->
+      <div class="prd-panel" id="prd-panel-5">
+
+        <!-- Form (hidden during generation / after result) -->
+        <div id="prd-panel-5-form">
+          <div class="prd-panel-inner">
+            <div class="prd-step-label">Step 5 of 5 — Stakeholders &amp; Timeline</div>
+            <h2 class="step-heading">Almost there — who's involved and when?</h2>
+            <div class="form-group">
+              <label class="field-label">Key stakeholders</label>
+              <input type="text" class="drawer-input" id="prd-stakeholders" placeholder="e.g. VP Product, Design Lead, Engineering Manager, Customer Success" />
+            </div>
+            <div class="form-group">
+              <label class="field-label">Target launch date or milestone</label>
+              <input type="text" class="drawer-input" id="prd-timeline" placeholder="e.g. Beta by June 2026, GA by Q3 2026" />
+            </div>
+            <div class="form-group">
+              <label class="field-label">Risks, open questions, or anything else leadership should know</label>
+              <textarea class="drawer-textarea" id="prd-risks" rows="4" placeholder="e.g. Risk: WebSocket scalability under load (spike test needed). Open Q: Do we support offline queuing? Dependency on Q2 infra work."></textarea>
+            </div>
+          </div>
+          <div class="prd-step-nav" id="prd-5-nav">
+            <button class="btn-secondary" data-prd-back="4">← Features</button>
+            <button class="btn-primary" id="prd-generate-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              Generate PRD
+            </button>
+          </div>
+        </div>
+
+        <!-- Generating state -->
+        <div class="prd-generating hidden" id="prd-generating">
+          <div class="prd-generating-top">
+            <div class="spinner"></div>
+            <div class="generating-label">Writing your PRD…</div>
+            <div class="generating-sub">Analyzing inputs → Structuring document → Writing sections</div>
+          </div>
+          <div class="prd-stream-preview" id="prd-stream-preview"></div>
+        </div>
+
+        <!-- Result -->
+        <div class="prd-result hidden" id="prd-result">
+          <div class="prd-result-header">
+            <div class="prd-result-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>
+              PRD ready
+            </div>
+            <div class="prd-result-actions">
+              <button class="btn-secondary" id="prd-edit-btn">Edit</button>
+              <button class="btn-primary" id="prd-export-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download PDF
+              </button>
+            </div>
+          </div>
+          <div class="prd-doc-preview" id="prd-doc-preview"></div>
+          <div class="prd-result-footer">
+            <button class="btn-link" id="prd-restart-btn">← Create another PRD</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SETTINGS VIEW -->
+    <section class="view" id="view-settings">
+      <div class="view-header">
+        <div>
+          <h1 class="view-title">Settings</h1>
+          <p class="view-subtitle">Configure your portal preferences.</p>
+        </div>
+      </div>
+      <div class="settings-grid">
+        <div class="card">
+          <div class="card-header"><h2 class="card-title">Profile</h2></div>
+          <div class="settings-field">
+            <label class="field-label">Name</label>
+            <input class="drawer-input" value="Sebastian" />
+          </div>
+          <div class="settings-field">
+            <label class="field-label">Role</label>
+            <input class="drawer-input" value="Design Lead" />
+          </div>
+          <div class="settings-field">
+            <label class="field-label">Organization</label>
+            <input class="drawer-input" value="Mural" />
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h2 class="card-title">API Keys</h2></div>
+          <div class="settings-field">
+            <label class="field-label">Anthropic API Key</label>
+            <input class="drawer-input" type="password" value="sk-ant-••••••••••••••••" />
+          </div>
+          <div class="settings-field">
+            <label class="field-label">OpenAI API Key</label>
+            <input class="drawer-input" type="password" placeholder="Optional" />
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h2 class="card-title">Notifications</h2></div>
+          <div class="toggle-row">
+            <span>Task completed</span>
+            <label class="toggle"><input type="checkbox" checked /><span class="toggle-slider"></span></label>
+          </div>
+          <div class="toggle-row">
+            <span>Agent messages</span>
+            <label class="toggle"><input type="checkbox" checked /><span class="toggle-slider"></span></label>
+          </div>
+          <div class="toggle-row">
+            <span>Document ready</span>
+            <label class="toggle"><input type="checkbox" checked /><span class="toggle-slider"></span></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

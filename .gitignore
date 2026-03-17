@@ -1,0 +1,18 @@
+# Environment
+.env
+
+# Database (local dev only — commit your seed, not your data)
+data/
+
+# Node
+server/node_modules/
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
